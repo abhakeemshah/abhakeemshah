@@ -2,7 +2,7 @@
   "login": "abhakeemshah",
   "name": "Abdul Hakeem Shah",
   "public_repos": 12,
-  "followers": 5,
+  "followers": 4,
   "stars": 0,
   "days": [
     {
@@ -1467,6 +1467,10 @@
     },
     {
       "date": "2026-12-28",
+      "count": 0
+    },
+    {
+      "date": "2026-12-29",
       "count": 0
     }
   ],
